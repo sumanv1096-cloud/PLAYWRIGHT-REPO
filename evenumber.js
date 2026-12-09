@@ -6,7 +6,7 @@ for (let i=0;i<str.length;i++)
 {
    for(let j=0;j<vowels.length;j++)
 {
-if(str.charAt(i).toLowerCase()==vowels.charAt(j).toLowerCase())
+if(str.charAt(i).toLowerCase()==vowels.charAt(j))
    {
  count++
  console.log("The character matching :",str.charAt(i));
